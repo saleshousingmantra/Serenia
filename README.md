@@ -26,3 +26,6 @@ TODO for the client: confirm the map pin (latitude/longitude) and set `lat`/`lon
 
 ## 2026-11-28 keyword pages
 Run `python3 scripts/kwpages.py .` then `python3 scripts/retrofit.py .` after `node scripts/build.mjs` or the scheduled `apply-schedule.py`. `kwpages.py` writes 18 keyword pages from `scripts/kwpages.json`; the `/flat-guides/` hub is linked from the footer by the retrofit. The daily guide job rewrites the sitemap and hub, so it must end with `retrofit.py`.
+
+## Guide depth (scripts/lengthen.py)
+`scripts/lengthen.py` adds fact-bound sections (wrapped in `<!--ext-->…<!--/ext-->`) to pages that were under 500 words, and `retrofit.py` runs it last, so regenerated pages keep them. It is idempotent. Add new text there, not by hand in the HTML. Never add a price, date or review that is not already on the site.
