@@ -24,16 +24,28 @@
 "hash": "419390711f26da92626018aeeb18a460"
 },
 "/blog/": {
-"date": "2026-11-29",
-"hash": "77994bae5f6eeced0c730f0fcba87cb9"
+"date": "2026-12-04",
+"hash": "f785e469413105f687883c9452a23dab"
 },
 "/blog/buying-guides/": {
-"date": "2026-11-28",
-"hash": "47c5e5169bf83c7f0a768b54570fd2f9"
+"date": "2026-12-04",
+"hash": "0a47996c7482491b6043f65ab2538b15"
 },
 "/blog/buying-guides/2-bhk-vs-3-bhk/": {
 "date": "2026-11-28",
 "hash": "ef882690f0b6c7055cbe4e1bcc58381f"
+},
+"/blog/buying-guides/serenia-home-loan-emi-examples/": {
+"date": "2026-12-04",
+"hash": "66f180761e289df7ee48eb735e1b19c5"
+},
+"/blog/buying-guides/serenia-price-per-sq-ft-explained/": {
+"date": "2026-12-04",
+"hash": "1e4bb1c6768619f27ec46e9d5fbf78d1"
+},
+"/blog/buying-guides/serenia-township-living-what-to-ask/": {
+"date": "2026-12-04",
+"hash": "72b6f8b588660e2550a4b9b5779e8579"
 },
 "/blog/buying-guides/what-is-a-simplex-home/": {
 "date": "2026-11-28",
@@ -72,28 +84,56 @@
 "hash": "57146d86c24ff8fac4fb542bf283fdc9"
 },
 "/blog/serenia/": {
-"date": "2026-11-28",
-"hash": "e50739f77034c4d878c2f261931caf93"
+"date": "2026-12-04",
+"hash": "99f96769f8f9bd07bfdbee8e6086b55e"
+},
+"/blog/serenia/serenia-2-bhk-floor-plans-room-sizes/": {
+"date": "2026-12-04",
+"hash": "400ec4e76fc3832b396267e234a123ad"
+},
+"/blog/serenia/serenia-3-bhk-floor-plans-room-sizes/": {
+"date": "2026-12-04",
+"hash": "a08c610f76e685dab2d9f9ef603959b9"
 },
 "/blog/serenia/serenia-amenities/": {
-"date": "2026-11-28",
-"hash": "5307d1018af7c933e8979a80e1424850"
+"date": "2026-12-04",
+"hash": "634dd19979616da628bd4c49c9d45193"
+},
+"/blog/serenia/serenia-clubhouse-party-hall-and-coworking/": {
+"date": "2026-12-04",
+"hash": "5ff65e0cc888b598e79a6d55f6d8e8f7"
 },
 "/blog/serenia/serenia-floor-plans/": {
-"date": "2026-11-28",
-"hash": "8febdfd84b4b79e86821cf86842d690d"
+"date": "2026-12-04",
+"hash": "be3959400a1851cf6acd02f0e9663d0b"
 },
 "/blog/serenia/serenia-kiwale-overview/": {
-"date": "2026-11-28",
-"hash": "995cdf2a064edc67d08f609645a3ffcf"
+"date": "2026-12-04",
+"hash": "2a3d5d2f6ebc0add5b364cc3bb565502"
+},
+"/blog/serenia/serenia-podium-garden-and-play-areas/": {
+"date": "2026-12-04",
+"hash": "be56aa56ee60cf615f161c6f7aede262"
 },
 "/blog/serenia/serenia-price-list/": {
-"date": "2026-11-28",
-"hash": "da44560771a284d6deae1328a0d50055"
+"date": "2026-12-04",
+"hash": "d22b912ce792418d788544bbb745faf0"
 },
 "/blog/serenia/serenia-rera-details/": {
 "date": "2026-11-28",
 "hash": "b439d163abdb5a76d9d6b1f9901c696a"
+},
+"/blog/serenia/serenia-safety-ev-charging-power-backup/": {
+"date": "2026-12-04",
+"hash": "5f8a6648c6e622996ba5a568ed492bd0"
+},
+"/blog/serenia/serenia-swimming-pool-and-gym/": {
+"date": "2026-12-04",
+"hash": "746a780b6f6091f988486449d5a737c9"
+},
+"/blog/serenia/serenia-which-floor-plan-to-choose/": {
+"date": "2026-12-04",
+"hash": "e3189f6f18e7b0b4ea1c484b76c12db4"
 },
 "/carpet-area-vs-built-up-vs-super-built-up/": {
 "date": "2026-11-28",
@@ -156,8 +196,8 @@
 "hash": "20aefa415c06e85d8893f0960c0cd554"
 },
 "/sitemap/": {
-"date": "2026-11-29",
-"hash": "eea6f68cee458ecdc1bf8bef641a1cbb"
+"date": "2026-12-04",
+"hash": "b6ab05bb24b8ae2c8489672449861c88"
 },
 "/total-flat-cost-calculator/": {
 "date": "2026-11-28",

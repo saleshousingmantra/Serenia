@@ -1,74 +1,90 @@
 {
- "domain": "https://sereniakiwale.com",
- "rel": true,
- "short": "Serenia Kiwale",
- "developer": "House of Jets",
- "region": "IN-MH",
- "placename": "Kiwale, near Mukai Chowk, Pune, Maharashtra",
- "phone": "+917415322403",
- "keywords": [
-  "Serenia",
-  "Serenia Kiwale",
-  "Serenia by House of Jets",
-  "flats in Kiwale Pune",
-  "simplex flats Pune",
-  "Mukai Chowk Kiwale",
-  "MahaRERA PM1260002602794"
- ],
- "summary": "Serenia by House of Jets, Kiwale, Pune: 2, 3 BHK and Simplex 4/6 BHK flats from ₹95 Lakh near Mukai Chowk. Prices, areas and specifications are indicative and subject to change; verify RERA (PM1260002602794) on MahaRERA.",
- "key_pages": [
-  [
-   "Home",
-   "/"
+  "domain": "https://sereniakiwale.com",
+  "rel": true,
+  "short": "Serenia Kiwale",
+  "developer": "House of Jets",
+  "region": "IN-MH",
+  "placename": "Kiwale, near Mukai Chowk, Pune, Maharashtra",
+  "phone": "+917415322403",
+  "keywords": [
+    "Serenia",
+    "Serenia Kiwale",
+    "Serenia by House of Jets",
+    "flats in Kiwale Pune",
+    "simplex flats Pune",
+    "Mukai Chowk Kiwale",
+    "MahaRERA PM1260002602794"
   ],
-  [
-   "Price list",
-   "/blog/serenia/serenia-price-list/"
+  "summary": "Serenia by House of Jets, Kiwale, Pune: 2, 3 BHK and Simplex 4/6 BHK flats from ₹95 Lakh near Mukai Chowk. Prices, areas and specifications are indicative and subject to change; verify RERA (PM1260002602794) on MahaRERA.",
+  "key_pages": [
+    [
+      "Home",
+      "/"
+    ],
+    [
+      "Price list",
+      "/blog/serenia/serenia-price-list/"
+    ],
+    [
+      "Floor plans",
+      "/blog/serenia/serenia-floor-plans/"
+    ],
+    [
+      "RERA details",
+      "/blog/serenia/serenia-rera-details/"
+    ],
+    [
+      "Amenities",
+      "/blog/serenia/serenia-amenities/"
+    ],
+    [
+      "Project overview",
+      "/blog/serenia/serenia-kiwale-overview/"
+    ],
+    [
+      "All guides",
+      "/blog/"
+    ],
+    [
+      "About this site",
+      "/about/"
+    ],
+    [
+      "2 BHK floor plans and room sizes",
+      "/blog/serenia/serenia-2-bhk-floor-plans-room-sizes/"
+    ],
+    [
+      "3 BHK floor plans and room sizes",
+      "/blog/serenia/serenia-3-bhk-floor-plans-room-sizes/"
+    ],
+    [
+      "Price per sq ft explained",
+      "/blog/buying-guides/serenia-price-per-sq-ft-explained/"
+    ],
+    [
+      "Home loan EMI examples",
+      "/blog/buying-guides/serenia-home-loan-emi-examples/"
+    ]
   ],
-  [
-   "Floor plans",
-   "/blog/serenia/serenia-floor-plans/"
+  "legal": {
+    "partner_text": "This website presents Serenia by House of Jets, a residential project at Kiwale, near Mukai Chowk, Pune. It is a marketing website that collects enquiries for the project's sales team, who will contact you about prices, offers and site visits.",
+    "independence": "",
+    "contact_id": "enquire"
+  },
+  "tabindex_classes": [
+    "grid4",
+    "amen",
+    "steps"
   ],
-  [
-   "RERA details",
-   "/blog/serenia/serenia-rera-details/"
+  "region_classes": {
+    "mbar": "Quick contact"
+  },
+  "css_append": "button[aria-controls$=\"interest-list\"] .v,.v{color:#56655f!important}\n#enquire .card .consent,.card .consent{color:#56655f!important}\n.mbar button[data-intent=\"whatsapp\"],button[style*=\"#1fa855\"]{background:#157a3c!important;color:#fff!important}\nfooter a{display:inline-block;padding:4px 0;min-height:24px}\narticle a,.prose a{color:#8a5a00}",
+  "extra_footer": [
+    [
+      "Flat guides",
+      "flat-guides/"
+    ]
   ],
-  [
-   "Amenities",
-   "/blog/serenia/serenia-amenities/"
-  ],
-  [
-   "Project overview",
-   "/blog/serenia/serenia-kiwale-overview/"
-  ],
-  [
-   "All guides",
-   "/blog/"
-  ],
-  [
-   "About this site",
-   "/about/"
-  ]
- ],
- "legal": {
-  "partner_text": "This website presents Serenia by House of Jets, a residential project at Kiwale, near Mukai Chowk, Pune. It is a marketing website that collects enquiries for the project's sales team, who will contact you about prices, offers and site visits.",
-  "independence": "",
-  "contact_id": "enquire"
- },
- "tabindex_classes": [
-  "grid4",
-  "amen",
-  "steps"
- ],
- "region_classes": {
-  "mbar": "Quick contact"
- },
- "css_append": "button[aria-controls$=\"interest-list\"] .v,.v{color:#56655f!important}\n#enquire .card .consent,.card .consent{color:#56655f!important}\n.mbar button[data-intent=\"whatsapp\"],button[style*=\"#1fa855\"]{background:#157a3c!important;color:#fff!important}\nfooter a{display:inline-block;padding:4px 0;min-height:24px}\narticle a,.prose a{color:#8a5a00}",
- "extra_footer": [
-  [
-   "Flat guides",
-   "flat-guides/"
-  ]
- ],
- "footer_br": true
+  "footer_br": true
 }
